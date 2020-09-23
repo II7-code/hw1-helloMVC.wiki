@@ -1,4 +1,4 @@
-# hw1-helloMVC 과제 보고서#
+_``_# hw1-helloMVC 과제 보고서#
 
 먼저 주신 파일을 바탕으로 하여 과제를 완성했습니다.
 
@@ -10,7 +10,7 @@
 
 [registerForm.jsp](WebContent/view/registerForm.jsp)
 
-[WebContent/view/registerForm.jsp](WebContent/view/registerForm.jsp)
+[WebContent/view/registerForm.jsp](https://github.com/II7-code/hw1-helloMVC/blob/master/WebContent/view/registerForm.jsp)
 
 [registerFail.jsp](WebContent/view/registerFail.jsp)
 
