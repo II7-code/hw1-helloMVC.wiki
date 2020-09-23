@@ -1,4 +1,4 @@
-_``_# hw1-helloMVC 과제 보고서#
+# hw1-helloMVC 과제 보고서
 
 먼저 주신 파일을 바탕으로 하여 과제를 완성했습니다.
 
@@ -8,13 +8,11 @@ _``_# hw1-helloMVC 과제 보고서#
 
 ## 1.register에 관련한 JSP부분
 
-[registerForm.jsp](WebContent/view/registerForm.jsp)
+[registerForm.jsp](https://github.com/II7-code/hw1-helloMVC/blob/master/WebContent/view/registerForm.jsp)
 
-[WebContent/view/registerForm.jsp](https://github.com/II7-code/hw1-helloMVC/blob/master/WebContent/view/registerForm.jsp)
+[registerFail.jsp](https://github.com/II7-code/hw1-helloMVC/blob/master/WebContent/view/registerFail.jsp)
 
-[registerFail.jsp](WebContent/view/registerFail.jsp)
-
-[registerSuccess.jsp](WebContent/view/registerSuccess.jsp)
+[registerSuccess.jsp](https://github.com/II7-code/hw1-helloMVC/blob/master/WebContent/view/registerSuccess.jsp)
  
 이 세부분을 구현했으며 registerForm에선 회원 등록에 대한 정보를 받는데 form형식은 기존에 주셨던 loginForm.jsp에서 형식을 따와서 회원가입에 필요한 정보들(아이디, 비밀번호, 이름, 성별, 이메일)등을 추가해주고 각각에 구분할 수 있는 적절한 name을 지어주었습니다. 그 중 성별은 input type을 radio로 설정하여 값을 받았습니다.
 
@@ -24,7 +22,7 @@ registerSuccess 는 등록 성공시에 후에 설명할 DoRegister.java에서 �
 
 ## 2.register에 관련한 JAVA부분
 
-[DoRegister.java](src/controller/DoRegister.java)
+[DoRegister.java](https://github.com/II7-code/hw1-helloMVC/blob/master/src/controller/DoRegister.java)
 
 먼저 registerForm에서 Post방식으로 정보를 넘겼기에 doPost에서 구현을 하였습니다. 입력한 각 정보를 받은 뒤 싱글턴으로 생성되어있는 instance를 service에 받아와서 이제 addCustomer로 구현을 하면 됐습니다.
 
