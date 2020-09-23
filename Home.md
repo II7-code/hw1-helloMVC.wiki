@@ -10,6 +10,8 @@
 
 [registerForm.jsp](WebContent/view/registerForm.jsp)
 
+[WebContent/view/registerForm.jsp](WebContent/view/registerForm.jsp)
+
 [registerFail.jsp](WebContent/view/registerFail.jsp)
 
 [registerSuccess.jsp](WebContent/view/registerSuccess.jsp)
